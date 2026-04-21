@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "klaviyo": {
+      "url": "https://mcp.klaviyo.com/mcp",
+      "type": "url"
+    },
+    "n8n": {
+      "url": "https://karmameju.app.n8n.cloud/mcp-server/http",
+      "type": "url"
+    },
+    "google-drive": {
+      "url": "https://drivemcp.googleapis.com/mcp/v1",
+      "type": "url"
+    }
+  }
+}
